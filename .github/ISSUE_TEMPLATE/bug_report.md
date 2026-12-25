@@ -1,8 +1,8 @@
 ---
 name: Bug report
-about: Create a report to help us improve
+about: Tell us what we broke!
 title: ''
-labels: ''
+labels: bug
 assignees: ''
 
 ---
@@ -10,31 +10,23 @@ assignees: ''
 ## Bug Description
 <!-- Please describe what's going wrong in your own words -->
 
-## What were you trying to do?
-<!-- Tell us what you were attempting when you encountered the problem -->
-
-## What actually happened?
-<!-- Describe what went wrong -->
-
-## What should have happened instead?
-<!-- Tell us what you expected to happen -->
-
 ## Steps to see the problem
-<!-- Help us see the same issue you're seeing -->
-1. Go to...
-2. Click on...
-3. Then...
-4. The problem appears
+<!-- What led to the issue? -->
+
+## Expected Outcome
+<!-- What was supposed to happen after the above steps? -->
+
+## Actual Outcome
+<!-- What actually happened instead? -->
+
+# Optional Details
+Everything below here is optional. Please use them if the above information feels insufficient to properly track down the bug. We appreciate as much information as you have & feel comfortable sharing!
 
 ## Screenshots
-<!-- If possible, add screenshots showing the problem -->
-<!-- Drag and drop images here or paste them -->
 
 ## When did this start?
-<!-- Did this just start happening? Has it always been broken? -->
 
 ## Browser/Device Information
-<!-- This helps us fix browser-specific issues -->
 - Browser (Chrome, Firefox, Safari, etc.):
 - Device (Desktop, Mobile, Tablet):
 - Operating System (Windows, Mac, iOS, Android):
